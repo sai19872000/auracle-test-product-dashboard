@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>auracle · test product</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="root" data-app>
+  <header>
+    <h1>auracle test product</h1>
+    <p class="subtitle">verifying generic backend inference</p>
+  </header>
+  <section id="kpi-strip" data-section="kpis">
+    <div class="kpi" data-key="services_up">
+      <span class="label">services up</span>
+      <span class="value" data-bind="services_up">—</span>
+    </div>
+    <div class="kpi" data-key="intents_24h">
+      <span class="label">intents 24h</span>
+      <span class="value" data-bind="intents_24h">—</span>
+    </div>
+  </section>
+  <section id="items" data-section="items">
+    <h2>recent items</h2>
+    <ul id="items-list" data-bind="items"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
